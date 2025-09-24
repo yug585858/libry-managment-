@@ -61,6 +61,11 @@ export default function Login({ setUser }) {
             value={password}
             onChange={(e) => setPassword(e.target.value)}
           />
+          <div className="text-right">
+            <Link to="/forgot-password" className="text-xs text-[#8b5e3c] underline hover:text-[#6b4226]">
+              Forgot Password?
+            </Link>
+          </div>
           <div className="flex items-center space-x-2">
             <span className="text-[#6b4226] font-semibold">{captcha.question}</span>
             <button type="button" onClick={refreshCaptcha} className="text-xs underline text-[#8b5e3c]">Refresh</button>
